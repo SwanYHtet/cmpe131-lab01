@@ -1,0 +1,3 @@
+Using branches is powerful and safe becasue it lets a team work on new feautures and fixes without breaking the main codebase. We see that each developer can commit and test changes on their own branch then merge into main only when the work is ready. And now we can see that this actually keeps main stab;le and reduces risk while many people work at the same time.
+
+Branching also helps prevent problems like overwriting someone else's changes, mixing unfinished code into the branch and making it hard to find what caused a bug. If something goes wrong, it's easier to review a branch without affecting the main project.
